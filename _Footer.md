@@ -1,1 +1,1 @@
-[Berita Lampung Barat](http://lampungtop.com) [Wisata Lampung Barat](http://lambar.org)
+[Berita Lampung Barat](http://lampungtop.com) [Wisata Lampung Barat](http://lambar.org) [Info Lampung Barat](http://lambar.net) [Liwa](http://rsudliwa.com) [Web Direktori](http://bedahugm.net) [Lampung Barat](http://lampungbarat.com)
