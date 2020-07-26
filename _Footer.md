@@ -1,0 +1,1 @@
+[Berita Lampung Barat](http://lampungtop.com) [Wisata Lampung Barat](http://lambar.org)
