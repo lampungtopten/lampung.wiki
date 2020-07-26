@@ -1,0 +1,3 @@
+Kabupaten [Lampung Barat](http://lampungtop.com) adalah salah satu kabupaten di provinsi [Lampung](http://lambar.org), Indonesia. Ibu kota kabupaten ini terletak di [Liwa](http://rsudliwa.com). Kabupaten ini dibentuk berdasarkan Undang-Undang Nomor 6 Tahun 1991 tanggal 16 Agustus 1991 yang merupakan hasil pemekaran dari Kabupaten Lampung Utara.
+
+Kabupaten ini dominan dengan perbukitan dengan pantai di sepanjang pesisir barat Lampung. Daerah pegunungan yang merupakan punggung Bukit Barisan, ditempati oleh vulkanik quarter dari beberapa formasi. Daerah ini berada pada ketinggian 50 - > 1000 mdpl. Daerah ini dilalui oleh sesar Semangka, dengan lebar zona sebesar ± 20 Km. Pada beberapa tempat dijumpai beberapa aktivitas vulkanik dan pemunculan panas bumi.[6] 
